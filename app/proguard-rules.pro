@@ -1,0 +1,2 @@
+-keep class ir.a52.timetracker.data.** { *; }
+-dontwarn androidx.room.**
